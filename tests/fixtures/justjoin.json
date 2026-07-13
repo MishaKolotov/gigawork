@@ -1,0 +1,781 @@
+{
+ "data": [
+  {
+   "guid": "cfafbfdd-39db-49a9-935c-f7750870a100",
+   "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--poznan-javascript",
+   "title": "Senior Frontend / Fullstack Engineer (AI-First | Next.js + Medusa.js)",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 120,
+     "to": 170,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "hour",
+     "gross": false,
+     "fromChf": 26.04204,
+     "fromEur": 28.22928,
+     "fromGbp": 24.36936,
+     "fromPln": 120,
+     "fromUsd": 32.58348,
+     "toChf": 36.89289,
+     "toEur": 39.99148,
+     "toGbp": 34.52326,
+     "toPln": 170,
+     "toUsd": 46.15993
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Poznań",
+     "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--poznan-javascript",
+     "street": "Poznań",
+     "latitude": 52.4056786,
+     "longitude": 16.9312766
+    },
+    {
+     "city": "Warszawa",
+     "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--warszawa-javascript",
+     "street": "Warszaw",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    },
+    {
+     "city": "Kraków",
+     "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--krakow-javascript",
+     "street": "Kraków",
+     "latitude": 50.0646501,
+     "longitude": 19.9449799
+    },
+    {
+     "city": "Gdańsk",
+     "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--gdansk-javascript",
+     "street": "Gdańsk",
+     "latitude": 54.3520252,
+     "longitude": 18.6466384
+    },
+    {
+     "city": "Wrocław",
+     "slug": "people-more-p-s-a--senior-frontend-fullstack-engineer-ai-first-next-js-medusa-js--wroclaw-javascript",
+     "street": "Wrocław",
+     "latitude": 51.1092948,
+     "longitude": 17.0386019
+    }
+   ],
+   "city": "Poznań",
+   "street": "Poznań",
+   "latitude": "52.4056786",
+   "longitude": "16.9312766",
+   "remoteInterview": true,
+   "companyName": "People More P.S.A.",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Mh_za-rOTA5Mr2oinAs1O-sMq5WX6cbnPuJHzGD73aM/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/c322e8b0e4952f4a5b91af363d487ebfc80fbaca.png",
+   "publishedAt": "2026-06-11T15:00:10.537Z",
+   "lastPublishedAt": "2026-05-18T14:31:48.409Z",
+   "expiredAt": "2026-08-16T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "pl",
+     "level": "c1"
+    },
+    {
+     "code": "en",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "60e74cf4-1428-44df-81fd-dec8db7044c0",
+   "slug": "link-group-senior-full-stack-developer-react-net-core--warszawa-javascript",
+   "title": "Senior Full Stack Developer (React & .NET Core)",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 120,
+     "to": 155,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "hour",
+     "gross": false,
+     "fromChf": 26.04204,
+     "fromEur": 28.22928,
+     "fromGbp": 24.36936,
+     "fromPln": 120,
+     "fromUsd": 32.58348,
+     "toChf": 33.637635,
+     "toEur": 36.46282,
+     "toGbp": 31.47709,
+     "toPln": 155,
+     "toUsd": 42.086995
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "link-group-senior-full-stack-developer-react-net-core--warszawa-javascript",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    },
+    {
+     "city": "Kraków",
+     "slug": "link-group-senior-full-stack-developer-react-net-core--krakow-javascript",
+     "street": "-",
+     "latitude": 50.0646501,
+     "longitude": 19.9449799
+    },
+    {
+     "city": "Wrocław",
+     "slug": "link-group-senior-full-stack-developer-react-net-core--wroclaw-javascript",
+     "street": "-",
+     "latitude": 51.1092948,
+     "longitude": 17.0386019
+    },
+    {
+     "city": "Poznań",
+     "slug": "link-group-senior-full-stack-developer-react-net-core--poznan-javascript",
+     "street": "-",
+     "latitude": 52.4056786,
+     "longitude": 16.9312766
+    },
+    {
+     "city": "Gdańsk",
+     "slug": "link-group-senior-full-stack-developer-react-net-core--gdansk-javascript",
+     "street": "-",
+     "latitude": 54.3520252,
+     "longitude": 18.6466384
+    }
+   ],
+   "city": "Warszawa",
+   "street": "-",
+   "latitude": "52.2296756",
+   "longitude": "21.0122287",
+   "remoteInterview": false,
+   "companyName": "Link Group",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Z_sxsKj7-tHd-9Jn_bIBXrD4hUKXAtL-snUIzjPa1No/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/b8ec131a1074810a98be228aa03cc01502dd077b.jpg",
+   "publishedAt": "2026-06-11T15:00:09.804Z",
+   "lastPublishedAt": "2026-03-25T14:19:54.340Z",
+   "expiredAt": "2026-06-23T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "5b2b53e5-8268-4292-8747-d815da48b754",
+   "slug": "remitly-senior-frontend-software-development-engineer-krakow-javascript",
+   "title": "Senior Frontend Software Development Engineer",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "hybrid",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 27000,
+     "to": 30000,
+     "currency": "pln",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true,
+     "fromChf": 5859.459,
+     "fromEur": 6351.588,
+     "fromGbp": 5483.106,
+     "fromPln": 27000,
+     "fromUsd": 7331.283,
+     "toChf": 6510.51,
+     "toEur": 7057.32,
+     "toGbp": 6092.34,
+     "toPln": 30000,
+     "toUsd": 8145.87
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Kraków",
+     "slug": "remitly-senior-frontend-software-development-engineer-krakow-javascript",
+     "street": "Mogilska 35",
+     "latitude": 50.0659571,
+     "longitude": 19.9667159
+    }
+   ],
+   "city": "Kraków",
+   "street": "Mogilska 35",
+   "latitude": "50.0659571",
+   "longitude": "19.9667159",
+   "remoteInterview": false,
+   "companyName": "Remitly",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/-VvuLHGxSaXrKzO_AGhjhIGKSdegxt7sZCe0cIl_WOU/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/17aa03fb851395352ac3aff3aa5752a03e99bcd9.png",
+   "publishedAt": "2026-06-11T15:00:09.114Z",
+   "lastPublishedAt": "2026-05-22T14:25:56.988Z",
+   "expiredAt": "2026-06-27T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "en",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": false,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "5ecfa563-d4f2-45c5-a1f5-8b722c571606",
+   "slug": "sii-senior-frontend-developer-with-aws-f-m-x--warszawa-javascript",
+   "title": "Senior Frontend Developer with AWS (f/m/x)",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "office",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": null,
+     "to": null,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false,
+     "fromChf": null,
+     "fromEur": null,
+     "fromGbp": null,
+     "fromPln": null,
+     "fromUsd": null,
+     "toChf": null,
+     "toEur": null,
+     "toGbp": null,
+     "toPln": null,
+     "toUsd": null
+    },
+    {
+     "from": null,
+     "to": null,
+     "currency": "pln",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true,
+     "fromChf": null,
+     "fromEur": null,
+     "fromGbp": null,
+     "fromPln": null,
+     "fromUsd": null,
+     "toChf": null,
+     "toEur": null,
+     "toGbp": null,
+     "toPln": null,
+     "toUsd": null
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "sii-senior-frontend-developer-with-aws-f-m-x--warszawa-javascript",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    }
+   ],
+   "city": "Warszawa",
+   "street": "-",
+   "latitude": "52.2296756",
+   "longitude": "21.0122287",
+   "remoteInterview": false,
+   "companyName": "Sii",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Y2cmVeVDJkLu5ocrQtOCFG436vb0t0F3sMvMKklgUjE/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/910110e3ba288ab2ac5dde6ddb8943676cea6d66.jpg",
+   "publishedAt": "2026-06-11T15:00:08.434Z",
+   "lastPublishedAt": "2026-05-21T14:41:15.085Z",
+   "expiredAt": "2026-08-19T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "en",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "b23ccfa1-c973-4c9f-8d7c-b4476e312ce0",
+   "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-poznan-javascript",
+   "title": "(Senior) Fullstack Developer with Node.js - Freelance",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "freelance",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 26,
+     "to": 35,
+     "currency": "eur",
+     "type": "b2b",
+     "unit": "hour",
+     "gross": false,
+     "fromChf": 23.985416,
+     "fromEur": 26,
+     "fromGbp": 22.444838,
+     "fromPln": 110.523322,
+     "fromUsd": 30.010266,
+     "toChf": 32.28806,
+     "toEur": 35,
+     "toGbp": 30.214205,
+     "toPln": 148.781395,
+     "toUsd": 40.398435
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Poznań",
+     "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-poznan-javascript",
+     "street": "-",
+     "latitude": 52.4056786,
+     "longitude": 16.9312766
+    },
+    {
+     "city": "Warszawa",
+     "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-warszawa-javascript",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    },
+    {
+     "city": "Kraków",
+     "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-krakow-javascript",
+     "street": "-",
+     "latitude": 50.0646501,
+     "longitude": 19.9449799
+    },
+    {
+     "city": "Wrocław",
+     "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-wroclaw-javascript",
+     "street": "-",
+     "latitude": 51.1092948,
+     "longitude": 17.0386019
+    },
+    {
+     "city": "Gdańsk",
+     "slug": "netguru--senior-fullstack-developer-with-node-js---freelance-gdansk-javascript",
+     "street": "-",
+     "latitude": 54.3520252,
+     "longitude": 18.6466384
+    }
+   ],
+   "city": "Poznań",
+   "street": "-",
+   "latitude": "52.4056786",
+   "longitude": "16.9312766",
+   "remoteInterview": true,
+   "companyName": "Netguru",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/ae9GIWyATrVR2kXJt4edH9qfSEDgZSbLyYJE9maDMLc/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/b58c8fb307aa139f8ab4a013d50a8479e5ac4d37.jpg",
+   "publishedAt": "2026-06-11T14:00:19.294Z",
+   "lastPublishedAt": "2026-06-08T14:00:14.130Z",
+   "expiredAt": "2026-09-06T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "en",
+     "level": "b2"
+    },
+    {
+     "code": "pl",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "9e8754ae-1439-43a4-a724-14644a88719a",
+   "slug": "dcv-technologies-product-engineer-warsaw-warszawa-javascript",
+   "title": "Product Engineer / Warsaw",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "hybrid",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": null,
+     "to": null,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false,
+     "fromChf": null,
+     "fromEur": null,
+     "fromGbp": null,
+     "fromPln": null,
+     "fromUsd": null,
+     "toChf": null,
+     "toEur": null,
+     "toGbp": null,
+     "toPln": null,
+     "toUsd": null
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "dcv-technologies-product-engineer-warsaw-warszawa-javascript",
+     "street": "Warszawa",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    }
+   ],
+   "city": "Warszawa",
+   "street": "Warszawa",
+   "latitude": "52.2296756",
+   "longitude": "21.0122287",
+   "remoteInterview": false,
+   "companyName": "DCV Technologies",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/PB8MM5QJuRy6y3diwjcKP6tl9G7M6gtyncT1j4IuBt8/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/afaca638bd092c7ca4dd9430328189acad755ae2.jpg",
+   "publishedAt": "2026-06-11T14:00:18.962Z",
+   "lastPublishedAt": "2026-05-12T13:18:42.186Z",
+   "expiredAt": "2026-08-13T21:59:59.999Z",
+   "openToHireUkrainians": true,
+   "languages": [
+    {
+     "code": "en",
+     "level": "b2"
+    }
+   ],
+   "applyMethod": "form",
+   "isSuperOffer": false,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "9a54bbc8-1579-4d86-bb44-0b2e09dd6454",
+   "slug": "reply-polska-sp-z-o-o--senior-fullstack-iot-engineer-katowice-javascript",
+   "title": "Senior Fullstack IoT Engineer",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "hybrid",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 13000,
+     "to": 22000,
+     "currency": "pln",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true,
+     "fromChf": 2821.221,
+     "fromEur": 3058.172,
+     "fromGbp": 2640.014,
+     "fromPln": 13000,
+     "fromUsd": 3529.877,
+     "toChf": 4774.374,
+     "toEur": 5175.368,
+     "toGbp": 4467.716,
+     "toPln": 22000,
+     "toUsd": 5973.638
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Katowice",
+     "slug": "reply-polska-sp-z-o-o--senior-fullstack-iot-engineer-katowice-javascript",
+     "street": "Wrocławska 54",
+     "latitude": 50.2648919,
+     "longitude": 19.0237815
+    }
+   ],
+   "city": "Katowice",
+   "street": "Wrocławska 54",
+   "latitude": "50.2648919",
+   "longitude": "19.0237815",
+   "remoteInterview": false,
+   "companyName": "Reply Polska Sp. z o. o.",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/ufV5ccUQMjPbDLgMa1WQsAw6z-YO7kVw2Z_YbF-3gdQ/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/69bfbf22c16d550080e85a1b5d377510e1bb3244.png",
+   "publishedAt": "2026-06-11T14:00:18.836Z",
+   "lastPublishedAt": "2026-05-21T13:51:25.481Z",
+   "expiredAt": "2026-08-19T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "5039637e-e14a-49db-9122-05112406ba6a",
+   "slug": "cloudfide-senior-node-js-engineer-warszawa-javascript-bce8f15a",
+   "title": "Senior Node.js Engineer",
+   "requiredSkills": [
+    "NodeJS",
+    "Node.js",
+    "TypeScript",
+    "MongoDB"
+   ],
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": null,
+     "to": null,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false,
+     "fromChf": null,
+     "fromEur": null,
+     "fromGbp": null,
+     "fromPln": null,
+     "fromUsd": null,
+     "toChf": null,
+     "toEur": null,
+     "toGbp": null,
+     "toPln": null,
+     "toUsd": null
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "cloudfide-senior-node-js-engineer-warszawa-javascript-bce8f15a",
+     "street": "-",
+     "latitude": 52.23584,
+     "longitude": 21.011959
+    },
+    {
+     "city": "Katowice",
+     "slug": "cloudfide-senior-node-js-engineer-katowice-javascript",
+     "street": "-",
+     "latitude": 50.2648919,
+     "longitude": 19.0237815
+    },
+    {
+     "city": "Kraków",
+     "slug": "cloudfide-senior-node-js-engineer-krakow-javascript-08a96285",
+     "street": "-",
+     "latitude": 50.0646501,
+     "longitude": 19.9449799
+    },
+    {
+     "city": "Poznań",
+     "slug": "cloudfide-senior-node-js-engineer-poznan-javascript",
+     "street": "-",
+     "latitude": 52.4056786,
+     "longitude": 16.9312766
+    },
+    {
+     "city": "Wrocław",
+     "slug": "cloudfide-senior-node-js-engineer-wroclaw-javascript-8510b582",
+     "street": "-",
+     "latitude": 51.1092948,
+     "longitude": 17.0386019
+    }
+   ],
+   "city": "Warszawa",
+   "street": "-",
+   "latitude": "52.2358400",
+   "longitude": "21.0119590",
+   "remoteInterview": false,
+   "companyName": "Cloudfide",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/4qYbDXgQimjhVeEsgcfLydqkZoTDqUtz9M8xa6_XbpA/h:200/w:200/plain/https://cloudfide.traffit.com/api/file/publicFileContent/20925",
+   "publishedAt": "2026-06-11T14:00:18.560Z",
+   "lastPublishedAt": "2026-05-06T13:44:00.099Z",
+   "expiredAt": "2026-08-04T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "21fcf2d1-ac7e-4685-b172-2ea004adc2da",
+   "slug": "netguru--senior-fullstack-engineer---freelance-warszawa-javascript-209fe5f9",
+   "title": "(Senior) Fullstack Engineer - Freelance",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 160,
+     "to": 160,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "hour",
+     "gross": false,
+     "fromChf": 34.72272,
+     "fromEur": 37.63904,
+     "fromGbp": 32.49248,
+     "fromPln": 160,
+     "fromUsd": 43.44464,
+     "toChf": 34.72272,
+     "toEur": 37.63904,
+     "toGbp": 32.49248,
+     "toPln": 160,
+     "toUsd": 43.44464
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "netguru--senior-fullstack-engineer---freelance-warszawa-javascript-209fe5f9",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287
+    },
+    {
+     "city": "Gdańsk",
+     "slug": "netguru--senior-fullstack-engineer---freelance-gdansk-javascript-01ccd46d",
+     "street": "-",
+     "latitude": 54.3520252,
+     "longitude": 18.6466384
+    },
+    {
+     "city": "Kraków",
+     "slug": "netguru--senior-fullstack-engineer---freelance-krakow-javascript-ff5e9c5b",
+     "street": "-",
+     "latitude": 50.0646501,
+     "longitude": 19.9449799
+    },
+    {
+     "city": "Lublin",
+     "slug": "netguru--senior-fullstack-engineer---freelance-lublin-javascript-fdc47848",
+     "street": "-",
+     "latitude": 51.2509458,
+     "longitude": 22.5747275
+    },
+    {
+     "city": "Rzeszów",
+     "slug": "netguru--senior-fullstack-engineer---freelance-rzeszow-javascript",
+     "street": "-",
+     "latitude": 50.0411867,
+     "longitude": 21.9991196
+    }
+   ],
+   "city": "Warszawa",
+   "street": "-",
+   "latitude": "52.2296756",
+   "longitude": "21.0122287",
+   "remoteInterview": false,
+   "companyName": "Netguru",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/ae9GIWyATrVR2kXJt4edH9qfSEDgZSbLyYJE9maDMLc/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/b58c8fb307aa139f8ab4a013d50a8479e5ac4d37.jpg",
+   "publishedAt": "2026-06-11T14:00:17.312Z",
+   "lastPublishedAt": "2026-04-09T13:26:51.211Z",
+   "expiredAt": "2026-07-08T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "en",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": true,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  },
+  {
+   "guid": "7f4bc431-f21c-4e15-ab4f-af9d261211da",
+   "slug": "clurgo-senior-full-stack-developer-devops-react-node-js--warszawa-javascript",
+   "title": "Senior Full Stack Developer / DevOps (React + Node.js)",
+   "requiredSkills": null,
+   "niceToHaveSkills": null,
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "employmentTypes": [
+    {
+     "from": 130,
+     "to": 170,
+     "currency": "pln",
+     "type": "b2b",
+     "unit": "hour",
+     "gross": false,
+     "fromChf": 28.21221,
+     "fromEur": 30.58172,
+     "fromGbp": 26.40014,
+     "fromPln": 130,
+     "fromUsd": 35.29877,
+     "toChf": 36.89289,
+     "toEur": 39.99148,
+     "toGbp": 34.52326,
+     "toPln": 170,
+     "toUsd": 46.15993
+    }
+   ],
+   "categoryId": 1,
+   "multilocation": [
+    {
+     "city": "Warszawa",
+     "slug": "clurgo-senior-full-stack-developer-devops-react-node-js--warszawa-javascript",
+     "street": "Jasna",
+     "latitude": 52.2348437,
+     "longitude": 21.0114411
+    }
+   ],
+   "city": "Warszawa",
+   "street": "Jasna",
+   "latitude": "52.2348437",
+   "longitude": "21.0114411",
+   "remoteInterview": true,
+   "companyName": "Clurgo",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/jt1GncXHjmWsK5lcDMd1TrxeIVO5hVLJZzUh7Uuy0AE/h:200/w:200/plain/https://s3.eu-west-1.amazonaws.com/images.justjoin.it/justjoinit/company-logos/1770647212_019c42cc50dc72e7860442bd00f208b7.png",
+   "publishedAt": "2026-06-11T14:00:08.202Z",
+   "lastPublishedAt": "2026-05-27T13:50:27.240Z",
+   "expiredAt": "2026-07-01T21:59:59.999Z",
+   "openToHireUkrainians": false,
+   "languages": [
+    {
+     "code": "en",
+     "level": "b2"
+    },
+    {
+     "code": "pl",
+     "level": "c1"
+    }
+   ],
+   "applyMethod": "external",
+   "isSuperOffer": false,
+   "promotedPosition": null,
+   "promotedKeyFilters": []
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "totalItems": 268,
+  "totalPages": 7,
+  "prevPage": null,
+  "nextPage": 2
+ }
+}

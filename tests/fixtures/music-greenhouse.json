@@ -1,0 +1,136 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/splice/jobs/8531686002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6407227002,
+      "location": {
+        "name": "New York, New York, United States"
+      },
+      "metadata": null,
+      "id": 8531686002,
+      "updated_at": "2026-05-20T17:35:00-04:00",
+      "requisition_id": "626",
+      "title": "Accounts Payable Specialist ",
+      "company_name": "Splice",
+      "first_published": "2026-05-11T12:21:00-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;WHO WE ARE:&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Splice is a creative platform for people who make music. Serious producers choose Splice Sounds to bring their ideas to life. A subscription to Splice inspires and accelerates creative success for digital music creators with an industry-leading catalog of sounds and samples and an expanding AI stack. With a rent-to-own marketplace of DAWs and plugins, the Splice experience seamlessly integrates into any music production workflow, regardless of DAW (Digital Audio Workstation). Via Splice, an unparalleled team of sound designers and sample creators are fueling the success of a growing global community of chart-topping producers, students, and DIY creators.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;HOW WE WORK:&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Splice, DISCO is a rallying cry for collaboration, accountability, and unity within our organization; Direct, Inclusive, Splice Together, Creator Centric, and Optimistic. Our shared success depends on o",
+      "departments": [
+        {
+          "id": 4007218002,
+          "name": "Finance & Operations",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4004047002,
+          "name": "Remote - U.S.",
+          "location": null,
+          "child_ids": [],
+          "parent_id": null
+        }
+      ]
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/splice/jobs/8575510002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6407227002,
+      "location": {
+        "name": "New York, New York, United States"
+      },
+      "metadata": null,
+      "id": 8575510002,
+      "updated_at": "2026-06-02T15:44:18-04:00",
+      "requisition_id": "626",
+      "title": "AP Specialist ",
+      "company_name": "Splice",
+      "first_published": "2026-06-02T15:44:18-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;WHO WE ARE:&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Splice is a creative platform for people who make music. Serious producers choose Splice Sounds to bring their ideas to life. A subscription to Splice inspires and accelerates creative success for digital music creators with an industry-leading catalog of sounds and samples and an expanding AI stack. With a rent-to-own marketplace of DAWs and plugins, the Splice experience seamlessly integrates into any music production workflow, regardless of DAW (Digital Audio Workstation). Via Splice, an unparalleled team of sound designers and sample creators are fueling the success of a growing global community of chart-topping producers, students, and DIY creators.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;HOW WE WORK:&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Splice, DISCO is a rallying cry for collaboration, accountability, and unity within our organization; Direct, Inclusive, Splice Together, Creator Centric, and Optimistic. Our shared success depends on o",
+      "departments": [
+        {
+          "id": 4007218002,
+          "name": "Finance & Operations",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4004047002,
+          "name": "Remote - U.S.",
+          "location": null,
+          "child_ids": [],
+          "parent_id": null
+        }
+      ]
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/splice/jobs/8590194002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 6430954002,
+      "location": {
+        "name": "Remote - U.S."
+      },
+      "metadata": null,
+      "id": 8590194002,
+      "updated_at": "2026-06-12T18:06:17-04:00",
+      "requisition_id": "632",
+      "title": "Product Engineer III",
+      "company_name": "Splice",
+      "first_published": "2026-06-12T16:32:25-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;WHO WE ARE:&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Splice is a creative platform for people who make music. Serious producers choose Splice Sounds to bring their ideas to life. A subscription to Splice inspires and accelerates creative success for digital music creators with an industry-leading catalog of sounds and samples and an expanding AI stack. With a rent-to-own marketplace of DAWs and plugins, the Splice experience seamlessly integrates into any music production workflow, regardless of DAW (Digital Audio W ... ;li&gt;&lt;strong&gt;Clear communication&lt;/strong&gt; \u2014 You communicate efficiently with both humans and agents about technical decisions, blockers, and outcomes&lt;/li&gt;\n&lt;li&gt;Proficiency in React, Next.js, and TypeScript (frontend) and Node.js/TypeScript (backend)&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;NICE TO HAVES:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience on a sm",
+      "departments": [
+        {
+          "id": 4007207002,
+          "name": "Engineering",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4004047002,
+          "name": "Remote - U.S.",
+          "location": null,
+          "child_ids": [],
+          "parent_id": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "jobs": [
+    {
+      "title": "Director of Technology (Remote, Contract)",
+      "excerpt": "OUR HIRING PROCESS:• We will review your application against our job requirements.",
+      "companyName": "INFUSE",
+      "companySlug": "infuse",
+      "companyLogo": "https://cdn-images.himalayas.app/nvgvozjgmnh9ftvot69x9jna5t8k",
+      "employmentType": "Contractor",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Director"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "Canada"
+      ],
+      "timezoneRestrictions": [
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5
+      ],
+      "categories": [
+        "Software-Development",
+        "Director-Of-Technology",
+        "Engineering-Leadership",
+        "Technical-Leadership",
+        "Software-Architecture",
+        "Remote-IT-Director",
+        "Senior-Director-Of-Technology",
+        "Technology-Director",
+        "Remote-Chief-Technology-Officer",
+        "Technology-Operations-Director",
+        "Director-Of-Information-Technology"
+      ],
+      "parentCategories": [],
+      "description": "<div class=\"content-intro\"><h3>OUR HIRING PROCESS:</h3><ul><li>We will review your application against our job requirements. We do not employ machine learning technologies during this phase as we believe every human deserves attention from another human. We do not think machines can evaluate your application quite like our seasoned recruiting professionals—every person is unique. We promise to give your candidacy a fair and detailed assessment.</li><li>We may then invite you to submit a video interview for the review of the hiring manager. This video interview is often followed by a test or short project that allows us to determine whether you will be a good fit for the team.</li><li>At this point, we will invite you to interview with our hiring manager and/or the interview team. Please note: We do not conduct interviews via text message, Telegram, etc. and we never hire anyone into our organization without having met you face-to-face (or via Zoom). You will be invited to come to a live meeting or Zoom, where you will meet our <a href=\"https://himalayas.app/companies/infuse\">INFUSE</a> team.</li><li>From there on, it’s decision time! If you are still excited to join <a href=\"https://himalayas.app/companies/infuse\">INFUSE</a> and we like you as much, we will have a conversation about your offer. We do not make offers without giving you the opportunity to speak with us live. <br><br><a href=\"https://himalayas.app/companies/infuse\">INFUSE</a> is committed to complying with applicable data privacy and security laws and regulations. For more information, please see our <a id=\"menur2ok1\" class=\"fui-Link ___1q1shib f2hkw1w f3rmtva f1ewtqcl fyind8e f1k6fduh f1w7gpdv fk6fouc fjoy568 figsok6 f1s184ao f1mk8lai fnbmjn9 f1o700av f13mvf36 f1cmlufx f9n3di6 f1ids18y f1tx3yz7 f1deo86v f1eh06m1 f1iescvh fhgqx19 f1olyrje f1p93eir f1nev41a f1h8hb77 f1lqvz6u f10aw75t fsle3fq f17ae5zn\" href=\"https://infuse.com/privacy-policy/\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">Privacy Policy</a></li></ul></div><p>We are looking for someone, who would lead <a href=\"https://himalayas.app/companies/infuse\">INFUSE</a>’s technology function, scaling a high-performing engineering organization while delivering secure, AI-native products on a modern stack.</p><hr><h3><strong>Responsibilities</strong></h3><ul><li>Own the technology strategy and execution roadmap across backend and frontend, ensuring delivery predictability, quality, and performance.</li><li>Lead and develop engineering leaders and teams (hiring, onboarding, goal setting, performance management, coaching, and career ladders).</li><li>Drive architecture and engineering standards for our stack: <strong>Node.js (latest LTS), NestJS, pnpm, esbuild</strong> on the backend; <strong>React,</strong><strong>Vue 3, Vite, pnpm</strong> on the frontend (with strong typing practices and modern engineering standards).</li><li>Build an <strong>AI-native engineering culture</strong>: identify and deliver high-impact AI use cases, set patterns for safe AI adoption, and define developer workflows for rapid iteration with appropriate governance.</li><li>Own edge and security posture with <strong>Cloudflare</strong> (WAF, DDoS, CDN, access controls as applicable), and ensure resilience, observability, and incident readiness.</li><li>Raise security and compliance maturity: threat modeling, secure SDLC, dependency management, access control, secrets management, vulnerability remediation SLAs, and audit readiness.</li><li>Establish modern engineering operations: delivery metrics, technical debt management, CI/CD expectations, release management, and post-incident reviews.</li></ul><hr><h3><strong>Requirements</strong></h3><ul><li>Proven experience in a senior technology leadership role (Director of Technology / Director of Engineering / VP Engineering / CTO), owning outcomes across multiple teams.</li><li>Distributed systems / event-driven architecture / Kafka / microservices + contract &amp; version governance.</li><li>Strong hands-on background with modern backend development, including <strong>Node.js</strong> in production environments; <strong>NestJS</strong> experience strongly preferred.</li><li>Experience leading frontend engineering in a modern framework.</li><li>Solid understanding of modern build and tooling practices (e.g., <strong>pnpm</strong>, <strong>esbuild</strong>, Vite ecosystem), performance tuning, and developer experience.</li><li>Demonstrated ability to deliver <strong>AI-native</strong> products and/or platforms, including practical experience with LLM-enabled workflows and safe adoption patterns.</li><li>Working knowledge of <strong>Cloudflare</strong> services and edge/security concepts (WAF, CDN, DDoS protection, access controls) and ability to incorporate them into a secure architecture.</li><li>Strong security mindset and experience improving security maturity (secure SDLC, risk management, incident response, and stakeholder communication).</li><li>Excellent communication: ability to present clearly to executives, align cross-functional teams, and make pragmatic decisions under ambiguity.</li><li>Ability to work <strong>EST business hours</strong> and collaborate effectively with distributed teams.</li><li>Familiarity with <strong>Claude Code</strong> or comparable AI-assisted engineering workflows.</li></ul><hr><h4>If you’re excited to lead an engineering organization building secure, AI-native products and scaling delivery excellence, apply now. We can’t wait to meet you!</h4><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523680,
+      "expiryDate": 1786707679,
+      "applicationLink": "https://himalayas.app/companies/infuse/jobs/director-of-technology-remote-contract-8942554079",
+      "guid": "https://himalayas.app/companies/infuse/jobs/director-of-technology-remote-contract-8942554079"
+    },
+    {
+      "title": "Freelance Data Science Engineer (Python & SQL)",
+      "excerpt": "Please submit your CV in English and indicate your level of English proficiency.",
+      "companyName": "Mindrift",
+      "companySlug": "mindrift",
+      "companyLogo": "https://cdn-images.himalayas.app/xq3hn9b4xx58golfhgf8twc4izd7",
+      "employmentType": "Contractor",
+      "minSalary": 58,
+      "maxSalary": 58,
+      "salaryPeriod": "hourly",
+      "seniority": [
+        "Senior"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "Germany"
+      ],
+      "timezoneRestrictions": [
+        1
+      ],
+      "categories": [
+        "Data-Science-&-Engineering",
+        "AI-Evaluation-Specialist",
+        "Freelance-Data-Science",
+        "Machine-Learning-Engineering",
+        "Python-Engineering",
+        "Freelance-Data-Science-Engineering",
+        "Freelance-Data-Scientist",
+        "Freelance-Data-Engineer",
+        "Data-Science-Freelancer",
+        "Data-Science-Freelance",
+        "Freelance-Data-Engineering",
+        "AI-Data-Science-Freelance"
+      ],
+      "parentCategories": [],
+      "description": "<p><em>Please submit your CV in English and indicate your level of English proficiency.</em></p><p><a href=\"https://himalayas.app/companies/mindrift\">Mindrift</a> connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems. <strong>Participation is project-based, not permanent employment.</strong></p><h3>What this opportunity involves </h3><p>While each project involves unique tasks, contributors may: </p><ul><li>Design original computational data science problems that simulate real-world analytical workflows across industries (telecom, finance, government, e-commerce, healthcare)</li><li>Create problems requiring Python programming to solve (using Pandas, Numpy, Scipy, Sklearn, Statsmodels, Matplotlib, Seaborn)</li><li>Ensure problems are computationally intensive and cannot be solved manually within reasonable timeframes (days/weeks)</li><li>Develop problems requiring non-trivial reasoning chains in data processing, statistical analysis, feature engineering, predictive modeling, and insight extraction</li><li>Create deterministic problems with reproducible answers: avoid stochastic elements or require fixed random seeds for exact reproducibility</li><li>Base problems on real business challenges: customer analytics, risk assessment, fraud detection, forecasting, optimization, and operational efficiency</li><li>Design end-to-end problems spanning the complete data science pipeline (data ingestion → cleaning → EDA → modeling → validation → deployment considerations)</li><li>Incorporate big data processing scenarios requiring scalable computational approaches</li><li>Verify solutions using Python with standard data science libraries and statistical methods</li><li>Document problem statements clearly with realistic business contexts and provide verified correct answers</li></ul><p><strong>What we look for </strong><br>This opportunity is a good fit for Data Science specialists with an experience in python open to part-time, non-permanent projects. Ideally, contributors will have:  </p><ul><li>5+ years of hands-on data science experience with proven business impact</li><li>Portfolio of completed projects and publications showcasing real-world problem-solving</li><li>Expert Python programming for data science (pandas, numpy, scipy, scikit-learn, statsmodels)</li><li>Expert statistical analysis and machine learning - deep understanding of algorithms, methods, and their practical applications</li><li>Expert with SQL and database operations for data manipulation and analysis</li><li>Experience with GenAI technologies (LLMs, RAG, prompt engineering, vector databases)</li><li>Understanding of MLOps practices and model deployment workflows</li><li>Knowledge of modern frameworks (TensorFlow, PyTorch, LangChain)</li><li>Strong written English (C1+).</li></ul><h3>How it works </h3><p>Apply → Pass qualification(s) → Join a project → Complete tasks → Get paid</p><h3>Project time expectations </h3><p>For this project, tasks are estimated to require around 10–20 hours per week during active phases, based on project requirements. This is an estimate, not a guaranteed workload, and applies only while the project is active. </p><h3>Compensation</h3><p>On this project, contributors can earn up to <strong>$58 per hour equivalent</strong>, depending on their level and pace of contribution.</p><p>Compensation varies across projects depending on scope, complexity, and required expertise. Please note that other projects on the platform may offer different earning levels based on their requirements.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523671,
+      "expiryDate": 1786707670,
+      "applicationLink": "https://himalayas.app/companies/mindrift/jobs/freelance-data-science-engineer-python-sql-468704638",
+      "guid": "https://himalayas.app/companies/mindrift/jobs/freelance-data-science-engineer-python-sql-468704638"
+    },
+    {
+      "title": "LLM Engineer - Freelancer",
+      "excerpt": "We're building a network of LLM Engineers who can design, build, and integrate practical AI features into existing products.",
+      "companyName": "Monterail",
+      "companySlug": "monterail",
+      "companyLogo": "https://cdn-images.himalayas.app/w3pcyavtgyti5a1meu0800fhr6aq",
+      "employmentType": "Contractor",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Mid-level"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "Poland"
+      ],
+      "timezoneRestrictions": [
+        1
+      ],
+      "categories": [
+        "LLM-Engineering",
+        "AI-Engineering",
+        "Machine-Learning-Engineering",
+        "Software-Engineering",
+        "AI-Integration",
+        "LLM-Engineer",
+        "AI-LLM-Engineer"
+      ],
+      "parentCategories": [
+        "Data Science"
+      ],
+      "description": "<p>We're building a network of <strong>LLM Engineers</strong> who can design, build, and integrate practical AI features into existing products. We're looking for people to collaborate with on a freelance basis - part-time or full-time, depending on project needs.</p><p>This role is focused on delivery, not ML research. What matters most is your engineering foundation and your ability to integrate AI into real production systems using Python, Node.js, or Ruby codebases.</p><h3>Requirements</h3><h3><strong>What we’re looking for</strong></h3><ul><li>Strong software engineering background - Python, Node.js, or Ruby</li><li>Hands-on experience integrating LLM APIs into production systems (OpenAI, Anthropic, or similar)</li><li>Ability to design pragmatic AI solutions within existing architectures</li><li>Experience building RAG pipelines, embeddings, and vector search</li><li>Understanding of cost, latency, and reliability constraints of AI systems</li><li>Ability to work independently with clients and set realistic expectations</li><li>Background in big data or data pipelines is a big plus</li><li>English B2/C1</li><li>Availability part-time or full-time (B2B contract)</li></ul><h3><strong>What you'll do</strong></h3><ul><li>Add AI functionality into existing Python, Node.js, and Ruby codebases</li><li>Build LLM-powered features: chat, summaries, classification, smart search, document Q&amp;A</li><li>Design lightweight RAG pipelines using embeddings and vector search</li><li>Work with vector DBs (pgvector, Pinecone, Qdrant)</li><li>Implement safe, reliable LLM endpoints (OpenAI, Anthropic, Azure)</li><li>Work directly with clients to shape AI features and reduce manual effort</li><li>Advise clients when NOT to use AI and navigate trade-offs around latency, accuracy, and cost</li></ul><h3><strong>What do we mean by freelance? </strong></h3><ul><li>Read more at <a href=\"https://www.monterail.com/more/monterail-tech-network\" rel=\"nofollow ugc noopener noreferrer\" class=\"external\" target=\"_blank\"><strong></strong></a><strong><a href=\"https://himalayas.app/companies/monterail\">Monterail</a> Tech Network </strong></li></ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523530,
+      "expiryDate": 1786707529,
+      "applicationLink": "https://himalayas.app/companies/monterail/jobs/llm-engineer-freelancer",
+      "guid": "https://himalayas.app/companies/monterail/jobs/llm-engineer-freelancer"
+    },
+    {
+      "title": "Industry Professionals – Open Source Talent Pool",
+      "excerpt": "Position Title: Industry Professionals – Open Source Talent Pool Employment Type: Full-time / Contract / Future Opportunities Location: Remote / Caribbean Industry Focus: Banking & Finance, Insurance, Shipping & Logistics, Utility & Energy, Healthcare / Medical Role OverviewWe are building a diverse talent pool of experienced professionals from key industries including Banking & Finance, Insurance, Shipping & Logistics, Utility & Energy, and Healthcare for upcoming opportunities across multiple organizations.",
+      "companyName": "TheHiveCareers",
+      "companySlug": "thehivecareers",
+      "companyLogo": "https://cdn-images.himalayas.app/cj85pdd0870xaq5xdxhby508bzul",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Mid-level"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "Barbados"
+      ],
+      "timezoneRestrictions": [
+        -4
+      ],
+      "categories": [
+        "Business-Operations",
+        "Risk-Management",
+        "&-Compliance",
+        "Data-Analysis",
+        "Project-Management",
+        "Healthcare-Administration",
+        "Insurance",
+        "Banking-&-Finance",
+        "Shipping-&-Logistics",
+        "Open-Source-Developer",
+        "Open-Source-Software-Developer",
+        "Open-Source-Engineer"
+      ],
+      "parentCategories": [
+        "Operations"
+      ],
+      "description": "<p><strong>Position Title:</strong> Industry Professionals – Open Source Talent Pool</p><p><strong>Employment Type:</strong> Full-time / Contract / Future Opportunities</p><p><strong>Location: </strong>Remote / Caribbean</p><p><strong>Industry Focus: Banking &amp; Finance, Insurance, Shipping &amp; Logistics, Utility &amp; Energy, Healthcare / Medical</strong></p><h3>Role Overview</h3><p>We are building a diverse talent pool of experienced professionals from key industries including Banking &amp; Finance, Insurance, Shipping &amp; Logistics, Utility &amp; Energy, and Healthcare for upcoming opportunities across multiple organizations.</p><p>Candidates will be considered for various roles depending on their expertise, including operations, risk management, compliance, data analysis, technology, project management, and business operations.</p><p>This is an excellent opportunity for professionals seeking new career opportunities, international exposure, and roles within global organizations.</p><h3>Key Responsibilities</h3><ul><li>Depending on the specific role, responsibilities may include:</li><li>Manage and support core business operations within your industry sector.</li><li>Ensure regulatory compliance, risk management, and operational efficiency.</li><li>Collaborate with cross-functional teams to improve business processes and service delivery.</li><li>Analyze business data to support strategic decision-making and performance improvements.</li><li>Support digital transformation, system improvements, or automation initiatives.</li><li>Maintain high standards of customer service, operational integrity, and professional communication.</li></ul><h3>Industry Background We Are Looking For</h3><h3>Banking &amp; Finance</h3><ul><li>Banking operations</li><li>Risk management</li><li>Compliance</li><li>Financial analysis</li><li>Treasury or payments</li><li>Insurance</li><li>Underwriting</li><li>Claims management</li><li>Risk assessment</li><li>Policy administration</li></ul><h3>Shipping &amp; Logistics</h3><ul><li>Supply chain management</li><li>Freight operations</li><li>Shipping documentation</li><li>Logistics coordination</li><li>Utility &amp; Energy</li><li>Energy operations</li><li>Infrastructure management</li><li>Project coordination</li><li>Regulatory compliance</li></ul><h3>Medical / Healthcare</h3><ul><li>Hospital administration</li><li>Healthcare operations</li><li>Medical support services</li><li>Healthcare data management</li></ul><h3>Required Qualifications</h3><ul><li>Bachelors degree in Business, Finance, Logistics, Healthcare, Engineering, or related field</li><li>2–10+ years of professional experience in relevant industry</li><li>Strong analytical and problem-solving skills</li><li>Excellent communication and teamwork abilities</li><li>Proficiency in Microsoft Office, data analysis tools, or industry systems</li></ul><h3>Preferred Skills</h3><ul><li>Experience working in international or multicultural environments</li><li>Knowledge of compliance, regulatory frameworks, or operational risk</li><li>Familiarity with ERP, CRM, or data reporting tools</li><li>Ability to work in remote or distributed teams</li></ul><h3>Why Join the Talent Pool</h3><ul><li>Access to multiple job opportunities across industries</li><li>Exposure to international companies and projects</li><li>Opportunities for career growth and professional development</li><li>Flexible work arrangements including remote opportunities</li></ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523483,
+      "expiryDate": 1786707483,
+      "applicationLink": "https://himalayas.app/companies/thehivecareers/jobs/industry-professionals-open-source-talent-pool-5178112102",
+      "guid": "https://himalayas.app/companies/thehivecareers/jobs/industry-professionals-open-source-talent-pool-5178112102"
+    },
+    {
+      "title": "Cybersecurity Engineer – Application Security Enablement",
+      "excerpt": "Labcorpis seeking aCybersecurity Engineer – Application Security Enablementto join our team in a remote capacity.",
+      "companyName": "Labcorp",
+      "companySlug": "labcorp",
+      "companyLogo": "https://cdn-images.himalayas.app/4a2knc74suqz3eok2941bfa7qvnf",
+      "employmentType": "Full Time",
+      "minSalary": 160000,
+      "maxSalary": 170000,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Senior"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Application-Security",
+        "Cybersecurity-Engineering",
+        "Secure-Software-Development",
+        "DevSecOps",
+        "Security-Engineering",
+        "Lead-Application-Security-Engineer",
+        "Senior-Cybersecurity-Engineer",
+        "Lead-Cybersecurity-Engineer",
+        "Application-Security-Lead"
+      ],
+      "parentCategories": [],
+      "description": "<div><div><p><a href=\"https://himalayas.app/companies/labcorp\">Labcorp</a>is seeking a<b>Cybersecurity Engineer – Application Security Enablement</b>to join our team in a remote capacity.</p></div><div><p><b>Location</b>: Remote</p></div><div><p>Applicants who live within 35 miles of either the Burlington, NC or Durham, NC location will follow a hybrid schedule. This schedule includes a minimum of three in-office days per week at an assigned location, either Burlington or Durham, supporting both collaboration and flexibility. </p></div><div><h3> </h3></div><div><p><b>Work Schedule:</b>This is afull‑time, exempt (salaried) position assigned to a First Shift schedule, with standard business hours of Monday through Friday, 8:00 a.m. to 5:00 p.m. in your local time zone.Business needs may occasionally require flexibility in work hours, including earlier, later, oradditionalhours, with reasonable notice provided when possible.</p></div><div><h3>Job Responsibilities</h3></div><div><h3>Application Security Design Standards &amp; Patterns</h3></div><div><ul><li><p>Define and document secure development standards and patterns for modern application architectures (web, API, microservices), with guidance grounded in industry best practices such as OWASP and informed by broader frameworks (i.e.NIST, CIS Controls).</p></li></ul></div><div><ul><li><p>Develop reusable patterns for common application scenarios such as secure APIs, service-to-servicecommunicationand front-end/back-end architecture.</p></li></ul></div><div><ul><li><p>Translate complex security risks into clear, developer-focused guidance that can be easily adopted.</p></li></ul></div><div><ul><li><p>Contribute to the creation of machine-consumable security patterns to support AI-enabled and automated development tools.</p></li></ul></div><div><h3>Secure Design Enablement</h3></div><div><ul><li><p>Collaboratewith engineers and architects during design discussions toprovide guidance on secure application architecture and design decisions.</p></li></ul></div><div><ul><li><p>Identifycommon security pitfalls early in the lifecycle.</p></li></ul></div><div><ul><li><p>Provide guidance onsecure integration and data protection patterns. For example:</p><h3>- Input validation and output encoding</h3><h3>- API security and authentication flows</h3><p>- Session management and token handling<br>- Secrets management and secure configuration</p></li></ul></div></div><div><div><ul><li><p>Promotesecure-by-design and secure-by-default principlesto enable efficient and secure development practices.</p></li></ul></div><div><h3>Identity &amp; Access Management (Supporting Role)</h3></div><div><ul><li><p>Support the integration of authentication and authorization patterns within applicationarchitecture.</p></li></ul></div><div><ul><li><p>Ensure secure implementation of protocols such as OAuth 2.0, OIDC, and SAML.</p></li></ul></div><div><ul><li><p>Align application security practices with identity and access management, identity governance, and privileged access management solutions.</p></li></ul></div><div><h3>Cross-Functional Collaboration</h3></div><div><ul><li><p>Partner with Digital IdentityServices, Cybersecurity Engineering, Product Security Testing, and other teams to provide application security guidance and support risk mitigation.</p></li></ul></div><div><ul><li><p>Collaborate withtheGovernance, Risk, and Compliance team to align application security practices with enterprise policies and regulatory requirements.</p></li></ul></div><div><ul><li><p>Work with Cybersecurity Operations to enhance detection and response capabilities forapplication-levelthreats.</p></li></ul></div><div><ul><li><p>Engage with Enterprise Architecture teams to influence secure design decisions.</p></li></ul></div><div><ul><li><p>Support data protection initiatives by ensuringappropriate controlsfor sensitive data handling and exposure mitigationareutilized.</p></li></ul></div><div><h3>Risk Advisory</h3></div><div><ul><li><p>Review vulnerability patterns and provide guidance on prioritization and remediation of application security risks.</p></li></ul></div><div><ul><li><p>Serve as a trusted advisor to engineering and architecture teams, offering practical and actionable security recommendations.</p></li></ul></div><div><ul><li><p>Support standardization of application security risk management practices across teams.</p></li></ul></div></div><div><div><h3>Continuous Improvement and Innovation</h3></div><div><ul><li><p>Stay current with emerging threats, vulnerabilities, and trends in application security.</p></li></ul></div><div><ul><li><p>Evaluate and evolve security standards to support cloud native, API first, distributed, and AI enabled applications.</p></li></ul></div><div><ul><li><p>Contribute to the development of scalable, consistent application security enablement practices across the organization.</p></li></ul></div><div><h3>Minimum Qualifications</h3></div><div><ul><li><p>High school diploma with <b>12 or more years of experience</b> in application security, secure software development, or cybersecurity engineering; or Associate degree with <b>10 or more years of experience</b>; or Bachelor’s degree in Computer Science, Information Security, or Engineering with <b>8 or more years of experience</b>; or Master’s degree in Computer Science, Information Security, or Engineering with <b>6 or more years of experience.</b></p></li><li><p><b>8 or more years of experience</b>in application security, secure software development, or cybersecurity engineering, with a focus onidentifyingand addressing application-layer risks.</p></li></ul></div><div><ul><li><p><b>5 or more years of experience</b>applying secure coding principles and addressing application security risks using OWASP Top 10 or similar best practices, with the ability to translate risks into actionable developer guidance.</p></li></ul></div><div><ul><li><p><b>3 or more years of experience</b>working with enterprise security frameworks such as NIST CSF, CIS Controls, or ISO 27001, withdemonstratedability to align application security practices tothese or otherapplicableframeworks.</p></li></ul></div><div><ul><li><p><b>3 or more years of experience</b>in application or software development, OR equivalent experience working closely with development teams, withdemonstratedability to engage developers credibly on secure coding practices, design, and remediation strategies.</p></li></ul></div><div><ul><li><p><b>5 or more years of experience</b>designing or securing web applications, APIs, and microservices architectures, including providing guidance on secure design decisions.</p></li></ul></div><div><ul><li><p><b>5 or more years of experience</b>identifying, analyzing, and guiding remediation of common vulnerabilities such as injection, XSS, CSRF, broken authentication, and insecure deserialization.</p></li></ul></div><div><ul><li><p><b>3 or more years of experience</b>applying secure design patterns in real-world systems, with the ability to guide teams on secure-by-design and secure-by-default principles.</p></li></ul></div><div><ul><li><p><b>2 or more years of experience</b>securing cloud-native applications and APIs in AWS or Azure, including advising on secure architecture and integration patterns.</p></li></ul></div><div><ul><li><p><b>2 or more years of experience</b>working with authentication and authorization protocols such as OAuth 2.0, OIDC, and SAML, including advising onappropriate implementationwithin application architectures.</p></li></ul></div><div><ul><li><p><b>3 or more years of experience</b>operatingin a consultative, cross-functional role,providingactionable security guidance to engineering and architecture teams and influencing secure design decisions.</p></li></ul></div><div><h3>Preferred Qualifications</h3></div><div><ul><li><p><b>3 or more years of experience</b>defining or contributing to secure development standards, guidelines, or reference architectures.</p></li></ul></div><div><ul><li><p><b>3 or more years of experience</b>integrating security into the software development lifecycle (SDLC), includingDevSecOpspractices and collaboration with CI/CD pipelines and development workflows.</p></li></ul></div></div><div><div><ul><li><p><b>3 or more years of experience</b>working with API security frameworks, standards, or tooling, with the ability to guide teams on securing modern API-driven architectures.</p></li></ul></div><div><ul><li><p><b>2or more years of experience</b>applying threat modeling methodologiestoidentifydesign-level risks and guide mitigation strategies with engineering and architecture teams.</p></li></ul></div><div><ul><li><p><b>2or more years of experience</b>working with application security testing tools (SAST, DAST, SCA), including interpreting findings and helping development teams prioritize and remediate vulnerabilities effectively.</p></li></ul></div><div><ul><li><p><b>1 or more years of experience</b>enablingthesecuredesign of AI-enabled applications, focusing on security controls and best practices, including emerging risks and secure design patterns, with the ability to guide engineering teams onsecureadoptionpractices.</p></li></ul></div><div><h3>Additional Job Standards</h3></div><div><ul><li><p>Experience supporting security testing or assessment teams.</p></li></ul></div><div><ul><li><p>Familiarity with identity and access management platforms such as Okta, Microsoft Entra ID, or SailPoint.</p></li></ul></div><div><ul><li><p>Broad familiarity with cloud platformsecuritycapabilities and their integration into enterprise environments.</p></li></ul></div><div><ul><li><p>Relevant certifications such as CSSLP, GWAPT, or CISSP.</p></li></ul></div><div><ul><li><p>Strong analytical andproblem‑solvingskills with a pragmatic approach to security solutions.</p></li></ul></div><div><ul><li><p>Developer‑focusedmindset with an understanding of modern application development practices.</p></li></ul></div><div><ul><li><p>Ability to simplify complex technical concepts for diverse audiences.</p></li></ul></div><div><ul><li><p>Strong collaboration skills across engineering, security, and architecture teams.</p></li></ul></div><div><ul><li><p>Proven ability to deliver practical, scalable, and reusable solutions.</p></li></ul></div><div><ul><li><p>High levelof professionalism, adaptability, and continuous learning mindset.</p></li></ul></div><div><ul><li><p>Strong communicationskills with the ability to translate complex security concepts into practical guidance.</p></li></ul></div><div><h3>About the Role</h3></div><div><p>The Cybersecurity Engineer – Application Security Enablement plays a critical role in strengthening<a href=\"https://himalayas.app/companies/labcorp\">Labcorp</a>’sapplication security posture by enabling secure design and development practices across engineering teams. This position combines deep technicalexpertisewith a consultative approach to guide teams in building secure, scalable applications. The role supports enterprise security strategy by embedding security standards, improving risk management practices, andadvancing secure development capabilities, including the adoption of emerging technologies such asAI‑enabledapplications.</p></div></div><div><h3>Application Window: 6/27/2026 </h3></div><div><h3>Pay Range: $160-170k</h3></div><div><p>All job offers will be based on a candidate’s skills andpriorrelevant experience, applicable degrees/certifications, as well as internal equity and market data. </p></div><div><p><b>Benefits: </b>Employees regularly scheduled to work 20 or more hours per week are eligible for comprehensive benefits including: Medical, Dental, Vision, Life, STD/LTD, 401(k), Paid Time Off (PTO) or Flexible Time Off (FTO), Tuition Reimbursement and Employee Stock Purchase Plan.<i> </i>Employees regularly scheduled to work less than 20hours,Casual, Intern, and Temporary employees are only eligible toparticipatein the 401(k) Plan.<i> </i>Employees who are regularly scheduled to work a 7 on/7 off schedule are eligible to receive all the foregoing benefits except PTO or FTO. For more detailed information, please <a href=\"https://careers.labcorp.com/global/en/us-rewards-and-wellness\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\"><u>click here</u></a>. </p></div><p><b><a href=\"https://himalayas.app/companies/labcorp\">Labcorp</a> is proud to be an Equal Opportunity Employer:</b></p><p><a href=\"https://himalayas.app/companies/labcorp\">Labcorp</a> strives for inclusion and belonging in the workforce and does not tolerate harassment or discrimination of any kind. We make employment decisions based on the needs of our business and the qualifications and merit of the individual. Qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), family or parental status, marital, civil union or domestic partnership status, sexual orientation, gender identity, gender expression, personal appearance, age, veteran status, disability, genetic information, or any other legally protected characteristic. Additionally, all qualified applicants with arrest or conviction records will be considered for employment in accordance with applicable law. </p><h3>We encourage all to apply</h3><p>If you are an individual with a disability who needs assistance using our online tools to search and apply for jobs, or needs an accommodation, please visit our <a href=\"https://careers.labcorp.com/global/en/accessibility\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">accessibility site</a> or contact us at <a href=\"mailto:Disability_apply@LabCorp.com\"></a><a href=\"https://himalayas.app/companies/labcorp\">Labcorp</a> Accessibility. For more information about how we collect and store your personal data, please see our <a href=\"https://www.labcorp.com/about/web-privacy-policy\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">Privacy Statement</a>.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523092,
+      "expiryDate": 1786707091,
+      "applicationLink": "https://himalayas.app/companies/labcorp/jobs/cybersecurity-engineer-application-security-enablement",
+      "guid": "https://himalayas.app/companies/labcorp/jobs/cybersecurity-engineer-application-security-enablement"
+    },
+    {
+      "title": "Global Wholesale Partner Support Agent (Remote, Remote, US)",
+      "excerpt": "​Our mission is to create the Experience of a Lifetime for our employees, so they can, in turn, create the Experience of a Lifetime for our guests.",
+      "companyName": "Vail Resorts",
+      "companySlug": "vailresortscareers",
+      "companyLogo": "https://cdn-images.himalayas.app/06fuwafv5mt0agypfql31xzj3q2t",
+      "employmentType": "Temporary",
+      "minSalary": 20,
+      "maxSalary": 22.19,
+      "salaryPeriod": "hourly",
+      "seniority": [
+        "Entry-level"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Customer-Service-Agent",
+        "Partner-Support-Specialist",
+        "Wholesale-Operations",
+        "Reservations-Specialist",
+        "Call-Center-Representative",
+        "Remote-Customer-Support-Specialist",
+        "Remote-Customer-Support-Agent",
+        "Remote-Customer-Service-Associate",
+        "Remote-Customer-Service-Representative"
+      ],
+      "parentCategories": [
+        "Customer Service"
+      ],
+      "description": "<p>​Our mission is to create the Experience of a Lifetime for our employees, so they can, in turn, create the Experience of a Lifetime for our guests. We own and operate the most renowned destination resorts in the world as well as regional and local ski areas outside major cities, and connect them all through one unrivaled network. We are looking for ambitious leaders, innovators and creators to join our talented team. If you’re ready to pursue your fullest potential, we want to get to know you!</p><p>Hiring for our seasonal positions occurs on a rolling basis. Applications will be accepted until December 15th or until the positions are filled (whichever is first).</p><h3>Job Summary:</h3><p style=\"margin:0.0in;line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">The Global Wholesale Partner Support Agent is a customer service focused position that works as part of our call center team to assist our partners with modifications, cancellations or any questions regarding their existing reservation as well as supporting the <a href=\"https://himalayas.app/companies/vailresortscareers\">Vail Resorts</a> Partner Portal. This is a great entry level position for someone interested in starting a career and growing within our company. This is a remote position.</p><h3>Job Specifications:</h3><ul><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Starting Wage: $20.00/hr - $22.19/hr</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Employment Type: Winter Seasonal 2026/2027</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Shift Type: Full Time hours available</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Minimum Age: At least 18 years of age</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Housing Availability: No</li></ul><h3>Job Responsibilities:</h3><ul><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Primary role: Private Lesson/Pass Rekeys throughout season Additional duties will be secondary to rekeys and may include:</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Provide guidance and troubleshooting for partners and tour operators using online booking portals (VRPP)</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Replying to partner and internal emails</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Book, modify and cancel tour operator and partner bookings ensuring accuracy via phone and Zendesk tickets</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Engage in first phase of problem resolution regarding partner/tour operator complaints</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Provide feedback for Sales Managers regarding partner/TO accounts</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Communicate effectively with various other departments within Vail and WB to resolve issues and process bookings/modifications</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Report any discrepancies found on the partner/internal booking systems, and any related websites etc. to ensure accuracy and consistency of information</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Work as a team to complete various audits throughout year</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Participate in additional ad hoc projects as needed</li></ul><h3>Job Requirements:</h3><ul><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">High School diploma or equivalent – required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Previous hospitality experience – preferred</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">English - required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Must be customer-focused with excellent verbal and written communication skills – required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Attention to detail with a high degree of accuracy - required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Able to work a flexible schedule including weekends and holidays as needed – required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Microsoft Office - required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Familiarity with <a href=\"https://himalayas.app/companies/vailresortscareers\">Vail Resorts</a> family of destinations - preferred</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Experience with hospitality software such as Revinate, AWS, Guest Connect, Inntopia, MS products, - preferred but not required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">A positive and professional attitude is essential for this position</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Enthusiasm for the travel industry is a plus</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Able to work on a computer and phones performing repetitive tasks for long periods of time throughout the day – required</li><li style=\"line-height:normal;font-size:12.0pt;font-family:Aptos, sans-serif\">Willingness to focus on personal development and adapting to ever changing situations is a key to being successful on this team</li></ul><p>The expected Total Compensation for this role is $20.00/hr - $22.19/hr. Individual compensation decisions are based on a variety of factors.</p><h3>Job Benefits</h3><ul><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Ski/Mountain Perks! Free passes for employees, employee discounted lift tickets for friends and family AND free ski lessons</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">MORE employee discounts on lodging, food, gear, and mountain shuttles</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">401(k) Retirement Plan</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Employee Assistance Program</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Excellent training and professional development</li></ul><p>Full Time roles are eligible for the above, plus:</p><ul><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Health Insurance; Medical Insurance, Dental Insurance, and Vision Insurance plans (for eligible seasonal employees after working 500 hours)</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Free ski passes for dependents</li><li style=\"font-size:10.0pt;font-family:arial, helvetica, sans-serif\">Critical Illness and Accident plans</li></ul><p>Employees can work remotely from British Columbia, Washington D.C., and the 16 U.S. states* in which we currently operate. This includes: California, Colorado, Indiana, Michigan, Minnesota, Missouri, New Hampshire, New York, Nevada, Ohio, Pennsylvania, Utah, Vermont, Washington State, Wisconsin, and Wyoming.</p><p>Please note that the ability to work in person or off-site, and the particulars related to such work, are subject to change at any time; and, accordingly, the Company reserves the right to change its policies and/or require in-person/in-office work or off-site work at any time in its sole discretion. </p><p>In completing this application, and when submitting related documentation, applicants may redact information that identifies their age, date of birth, and/or dates of attendance at or graduation from an educational institution. </p><p>We follow all federal, state, and local laws including restrictions on child/minor labor. Minors hired into this position will not be asked or permitted to engage in any activities restricted to adult workers.</p><p><a href=\"https://himalayas.app/companies/vailresortscareers\">Vail Resorts</a> is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, protected veteran status or any other status protected by applicable law.</p><p align=\"right\"><em>Requisition ID  515110</em><br><em>Reference Date: 06/05/2026 <br>Job Code Function: Reservations</em></p><h3>​</h3><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523793,
+      "expiryDate": 1786707792,
+      "applicationLink": "https://himalayas.app/companies/vailresortscareers/jobs/global-wholesale-partner-support-agent-remote-remote-us",
+      "guid": "https://himalayas.app/companies/vailresortscareers/jobs/global-wholesale-partner-support-agent-remote-remote-us"
+    },
+    {
+      "title": "Billing Resolution Specialist I - Digitech - Remote",
+      "excerpt": "The Sarnova Family of companies includes Digitech Computer, Bound Tree Medical, Tri-anim Health Services and Cardio Partners.",
+      "companyName": "Sarnova",
+      "companySlug": "sarnova",
+      "companyLogo": "https://cdn-images.himalayas.app/74nul1zfh88fdklzkhvro7djwqz1",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Entry-level"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "Australia",
+        "Canada",
+        "India",
+        "Ireland",
+        "South Africa",
+        "United Kingdom",
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        0,
+        1,
+        2,
+        5.5,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        14
+      ],
+      "categories": [
+        "Medical-Billing",
+        "EMS-Billing",
+        "Claims-Processing",
+        "Revenue-Cycle-Management",
+        "Healthcare-Administrative",
+        "Billing-Resolution-Specialist",
+        "Billing-Support-Analyst",
+        "Billing-Analyst",
+        "Customer-Service"
+      ],
+      "parentCategories": [
+        "Customer Service"
+      ],
+      "description": "<p>The <a href=\"https://himalayas.app/companies/sarnova\">Sarnova</a> Family of companies includes Digitech Computer, Bound Tree Medical, Tri-anim Health Services and Cardio Partners.</p><p>Digitech is a leading provider of advanced billing and technology services to the EMS transport industry. Since its founding in 1984, Digitech has refined its software platform to create a cloud-based billing and business intelligence solution that monitors and automates the entire EMS revenue lifecycle. Digitech leverages its proprietary technology to offer fully outsourced services that maximize collections, protect compliance, and deliver results for clients.</p><h3>Summary:</h3><p>The Billing Resolution Specialist (BRSI) plays a critical role in Digitech’s RCM process by ensuring claims are coded and billed accurately and in a timely manner. The BRSI must maintain a strong working knowledge of billing rules and regulations for all payor types across the various regions in which they process claims. This role requires strong attention to detail and a commitment to the highest quality standards. The BRSI is primarily focused on resolving any issues that prevent a claim from being released to the appropriate payor. Maintaining the highest billing standards is essential to Digitech achieving its overall quality goals and vision: to be the trusted partner of choice that 100% of our clients would recommend to a friend or colleague.</p><h3>Essential Duties and Responsibilities:</h3><ul><li>Perform post-billing review for eligible/valid patient or other applicable signatures to release claims for payment</li><li>Conduct post-billing review for third-party liability coverage</li><li>Review hospice-related claims to determine the appropriate payor</li><li>Review insurance information captured after initial billing to determine the correct payor</li><li>Submit new and corrected claims through online payor portals</li><li>Perform quality assurance reviews of claims processed by other segments</li><li>Attend and actively participate in team huddles and other required meetings</li><li>Consistently meet or exceed production goals while maintaining high-quality work</li><li>Provide timely feedback to leadership based on tasks worked</li><li>Maintain a high level of compliance with all regulatory requirements and internal policies and procedures</li><li>Adhere to all Digitech HIPAA privacy policies and procedures. This includes always maintaining the confidentiality and security of sensitive patient information</li><li>Additional job duties as assigned</li></ul><h3>Skills/Experience Required:</h3><ul><li>Education: High School Diploma or equivalent</li><li>3+ years EMS Billing preferred</li><li>Certified Ambulance Coder (CAC) preferred</li><li>Demonstrated ability or willingness to attain QMC Biller Certification upon employment</li><li>Highly detailed-oriented</li><li>Proficient in Excel functions such as filters, pivot tables, and conditional formatting</li><li>Strong working knowledge of EMS billing rules and regulations, and a clear understanding of health insurance payor groups (Medicare, Medicaid, Commercial)</li><li>Ability to identify problems and escalate issues appropriately to leadership</li><li>Ability to quickly adapt to, learn, and retain changing client, payor, state, and MAC region rules and specifications</li><li>Quality-focused and process-driven</li><li>Excellent problem-solving skills</li><li>Ability to independently manage all aspects of the job role including required goals and business practices in a remote environment</li></ul><p><a href=\"https://himalayas.app/companies/sarnova\">Sarnova</a> is an Equal Opportunity Employer. We offer a competitive salary, commensurate with experience, along with a comprehensive benefits package, including 401(k) Plan. EO/M/F/Veterans/Disabled.</p><p>Our mission is to be the best partner for those who save and improve patients’ lives. Excellence in delivering upon our mission is dependent upon having a diverse team that is empowered to bring their full, authentic self to work each day. We strive to create a workplace that reflects the communities we serve, and we are passionate about creating an inclusive workplace that promotes and values diversity.</p><h3>#digitech</h3><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523767,
+      "expiryDate": 1786707767,
+      "applicationLink": "https://himalayas.app/companies/sarnova/jobs/billing-resolution-specialist-i-digitech-remote",
+      "guid": "https://himalayas.app/companies/sarnova/jobs/billing-resolution-specialist-i-digitech-remote"
+    },
+    {
+      "title": "Remote Attorney",
+      "excerpt": "We are seeking a highly competent and motivated Remote Attorney to join our team.",
+      "companyName": "Remote Raven",
+      "companySlug": "remote-raven",
+      "companyLogo": "https://cdn-images.himalayas.app/oaheqa07oayd4tnhfut4h72anrd2",
+      "employmentType": "Full Time",
+      "minSalary": 10,
+      "maxSalary": 13,
+      "salaryPeriod": "hourly",
+      "seniority": [
+        "Senior"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "Philippines"
+      ],
+      "timezoneRestrictions": [
+        8
+      ],
+      "categories": [
+        "Real-Estate-Law",
+        "Corporate-Law",
+        "Securities-Law",
+        "Legal-Compliance",
+        "Legal-Counsel",
+        "Remote-Attorney",
+        "Remote-Lawyer",
+        "Remote-Legal-Counsel",
+        "Remote-Immigration-Attorney",
+        "Remote-Family-Law-Attorney"
+      ],
+      "parentCategories": [],
+      "description": "<p>We are seeking a highly competent and motivated <strong>Remote Attorney</strong> to join our team. This role will provide essential legal and administrative assistance, allowing the legal team to offload specific tasks across three broad practice areas: <strong>Commercial Real Estate Transactions</strong>, <strong>Corporate Law</strong>, and <strong>Securities Regulation</strong>.</p><p>The ideal candidate will be adept at managing legal documentation, coordinating transactions, ensuring compliance, and providing thorough legal research.</p><h3>Key Responsibilities</h3><p>The primary responsibilities will cover a range of legal and administrative functions, including but not limited to:</p><h3>📝 Document Review &amp; Drafting</h3><ul><li>Perform <strong>Basic / Form Agreement Review</strong>, including documents such as <strong>Non-Disclosure Agreements (NDAs)</strong>, <strong>Subordination, Non-Disturbance, and Attornment Agreements (SNDAs)</strong>, and other standard legal forms.</li><li>Draft <strong>Initial Template Agreements</strong>, which may include <strong>Asset/Target Asset Representation (AAR/TAR) agreements</strong>, <strong>Tenancy in Common (TIC) Agreement</strong> paperwork, <strong>Estoppel Agreements</strong>, and basic <strong>lease amendments</strong>.</li><li>Handle <strong>Securities Filings</strong>, such as <strong>Form D filings</strong>, <strong>Accredited Investor Verification Letters</strong>, and <strong>Subscription Agreements</strong>.</li></ul><h3>💼 Corporate &amp; Transactional Support</h3><ul><li>Manage <strong>Legal Due Diligence (D/D) Transaction Coordination</strong> for refinances and acquisitions.</li><li>Manage <strong>Entity Formation and Compliance</strong>, including:</li><ul><li>Filing formation documents in the applicable jurisdiction.</li><li>Managing compliance with <strong>statutory agent and annual reporting requirements</strong>.</li><li>Maintaining the <strong>organizational chart</strong> and <strong>entity map</strong>. * Assist with <strong>3rd Party Report Audits</strong>, including review and input on documents like <strong>ALTA Surveys</strong>, <strong>Phase I Environmental Site Assessments (ESAs)</strong>, <strong>Zoning Reports</strong>, and <strong>Property Condition Assessments (PCAs)</strong>.</li></ul></ul><h3>📈 Compliance &amp; Administration</h3><ul><li>Provide <strong>Management of Debt Covenants</strong>, which involves managing and updating the <strong>debt tracker</strong> for loan covenants and managing those covenants alongside the asset management team (where applicable).</li><li>Perform <strong>Legal Research</strong> on legal uncertainties and summarize findings in a <strong>memo or brief</strong> for review.</li><li>Handle <strong>Marketing Compliance</strong>, reviewing and advising on routine marketing communications from a legal compliance perspective, and bringing uncertainties to the legal counsel.</li><li>Assist with <strong>New Hire Onboarding</strong>, including drafting the offer letter and employment agreement, and obtaining necessary tax forms.</li></ul><h3>Qualifications</h3><ul><li>Licensed attorney or JD</li></ul><ul><li>Familiarity with the legal aspects of <strong>commercial real estate transactions, corporate law, and/or securities regulation</strong> is highly preferred.</li><li>Strong document management and drafting skills.</li><li>Excellent research abilities and experience writing legal memos or briefs.</li><li>Proficiency in compliance tracking and legal administration.</li></ul><h3>Requirements</h3><h3>This is a full time role</h3><h3>Up to $10-$13/hr</h3><h3>100% Remote</h3><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523647,
+      "expiryDate": 1786707646,
+      "applicationLink": "https://himalayas.app/companies/remote-raven/jobs/remote-attorney",
+      "guid": "https://himalayas.app/companies/remote-raven/jobs/remote-attorney"
+    },
+    {
+      "title": "Account Executive 4",
+      "excerpt": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+      "companyName": "Twilio",
+      "companySlug": "twilio",
+      "companyLogo": "https://cdn-images.himalayas.app/540gx6w3jpqpbhcthgz9624mrm98",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Mid-level"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "Mexico"
+      ],
+      "timezoneRestrictions": [
+        -8,
+        -7,
+        -6,
+        -5
+      ],
+      "categories": [
+        "Sales",
+        "Account-Executive",
+        "Business-Development",
+        "B2B-Sales",
+        "New-Business-Development",
+        "Account-Executive-(AE)",
+        "Sales-Account-Executive",
+        "Account-Sales-Executive",
+        "Account-Executive-(Enterprise)",
+        "Senior-Account-Executive"
+      ],
+      "parentCategories": [
+        "Sales"
+      ],
+      "description": "<div class=\"content-intro\"><h3>Who we are </h3><p>At <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\"> hundreds of thousands of businesses </a>and empower millions of developers worldwide to craft personalized customer experiences.</p><p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at <a href=\"https://himalayas.app/companies/twilio\">Twilio</a> is in your hands.<br><br>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>ns!</p><h3>.</h3></div><h3>See yourself at <a href=\"https://himalayas.app/companies/twilio\">Twilio</a></h3><p>Join the team as <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>’s next Senior New Business Account Executive.</p><h3>About the job</h3><p>As a New Business Account Executive, you will be responsible for driving new business opportunities and expanding <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>'s presence in the Mexican market. You will work closely with potential clients to understand their communication needs and demonstrate how <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>'s solutions can enhance their business operations.</p><h3>Responsibilities</h3><h3>In this role, you’ll:</h3><ul><li>Identify and prospect new business opportunities within the Mexican market.</li><li>Develop and maintain a robust sales pipeline through strategic outreach and networking.</li><li>Conduct thorough needs assessments to understand customer requirements and tailor <a href=\"https://himalayas.app/companies/twilio\">Twilio</a> solutions accordingly.</li><li>Present and demonstrate <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>'s product suite, including Messaging, Voice, Flex, and more, to potential clients.</li><li>Collaborate with internal teams to ensure seamless onboarding and implementation for new clients.</li><li>Achieve and exceed sales targets and performance metrics.</li><li>Stay informed about industry trends and competitive landscape to effectively position <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>'s offerings.</li><li>Build and maintain strong relationships with key stakeholders and decision-makers.</li></ul><h3>Qualifications </h3><p><a href=\"https://himalayas.app/companies/twilio\">Twilio</a> values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering <a href=\"https://himalayas.app/companies/twilio\">Twilio</a>. We are always looking for people who will bring something new to the table!</p><h3>*Required:</h3><ul><li>Bachelor's degree in Business, Engineering, or a related field.</li><li>10+ years of proven track record of success in B2B sales, preferably within the technology or communications for the financial industry</li><li>Strong understanding of the Mexican market and business culture.</li><li>Excellent communication and presentation skills in both Spanish and English.</li><li>Ability to work independently and as part of a team in a fast-paced environment.</li><li>Proficiency in CRM software and sales tools.</li><li>Strong sales discovery skills, objection handling, business acumen, and closing skills.</li></ul><h3>Desired:</h3><ul><li>Demonstrated ability to manage complex sales cycles and negotiate effectively.</li><li>Strong analytical skills with the ability to interpret sales data and market trends.</li></ul><h3>Location</h3><p>This role will be remote, and based in Mexico.</p><h3>Travel </h3><p>We prioritize connection and opportunities to build relationships with our customers and each other. For this role, approximately 15% travel is anticipated to help you connect in-person in a meaningful way. </p><h3>What We Offer</h3><p>Working at <a href=\"https://himalayas.app/companies/twilio\">Twilio</a> offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.</p><div class=\"content-conclusion\"><h3><a href=\"https://himalayas.app/companies/twilio\">Twilio</a> thinks big. Do you?</h3><p>We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call <a href=\"https://www.twilio.com/company/values\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\"></a><a href=\"https://himalayas.app/companies/twilio\">Twilio</a> Magic. Additionally, we empower employees to build <a href=\"https://twilio.org/support-and-resources/impact-fund\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">positive change in their communities</a> by supporting their volunteering and donation efforts.</p><p>So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, <a href=\"https://www.twilio.com/company/jobs#open-positions\" rel=\"nofollow ugc noopener noreferrer\" target=\"_blank\">please consider other open positions.</a></p><p><strong><a href=\"https://himalayas.app/companies/twilio\">Twilio</a> is proud to be an equal opportunity employer.</strong> We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, <a href=\"https://himalayas.app/companies/twilio\">Twilio</a> participates in the E-Verify program in certain locations, as required by law.</p></div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523581,
+      "expiryDate": 1786707581,
+      "applicationLink": "https://himalayas.app/companies/twilio/jobs/account-executive-4",
+      "guid": "https://himalayas.app/companies/twilio/jobs/account-executive-4"
+    },
+    {
+      "title": "Corporate Counsel- Supply Chain",
+      "excerpt": "We are seeking a commercially minded Corporate Counsel to join our legal team in a highly visible role supporting our global Supply Chain organization—one of the most dynamic and impactful areas of our business.",
+      "companyName": "Cummins",
+      "companySlug": "cummins",
+      "companyLogo": "https://cdn-images.himalayas.app/shpftekah0y9svh1us5kvcxq7041",
+      "employmentType": "Full Time",
+      "minSalary": null,
+      "maxSalary": null,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Senior"
+      ],
+      "currency": null,
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Corporate-Law",
+        "Supply-Chain-Legal-Counsel",
+        "Commercial-Law",
+        "Contract-Negotiation",
+        "In-House-Counsel",
+        "Senior-Supply-Chain-Legal-Counsel",
+        "Corporate-Legal-Counsel",
+        "Senior-Legal-Manager-Supply-Chain"
+      ],
+      "parentCategories": [],
+      "description": "<p>We are seeking a commercially minded <strong>Corporate Counsel</strong> to join our legal team in a highly visible role supporting our global <strong>Supply Chain</strong> organization—one of the most dynamic and impactful areas of our business. With more than $20B in annual transactions and a procurement function of approximately 750 employees, this role offers the opportunity to partner directly with senior leaders and drive meaningful impact across high-value commercial activities. The <strong>Corporate Counsel – Supply Chain </strong>will work closely with stakeholders across six sectors, serving as a trusted advisor on procurement and transactional matters that are critical to our operations. Although, ideally based in Indianapolis, this is a remote opportunity. </p><p>This position is ideal for someone who brings deep expertise in supply chain commercial transactions within a manufacturing or industrial environment and who is passionate about the procurement domain. You’ll play a key role in delivering practical, value-added solutions to both internal and external stakeholders, helping the business manage risk while enabling speed and efficiency. At the same time, you will contribute to the evolution of our processes—moving from reactive, legacy approaches to more scalable, forward-thinking ways of working in a company that continues to grow in size and complexity. Success in this role will require strong relationship-building skills, a consultative mindset, and the ability to operate effectively in a fast-paced, high-volume environment.</p><p><strong>In this role, you will make an impact in the following ways: </strong></p><ul><li>Serve as a trusted legal advisor to supply chain and procurement leaders, delivering practical, risk-balanced guidance across purchasing, commercial transactions, and supplier relationships </li><li>Independently lead high-volume, complex legal matters, including contract negotiations, dispute resolution, and project support in a fast-paced environment </li><li>Enable business outcomes through pragmatic counsel, balancing legal risk with operational needs to drive speed, efficiency, and consistency </li><li>Strengthen procurement and commercial contracting practices, partnering with stakeholders to implement best practices, provide training, and increase standardization </li><li>Apply deep legal and commercial acumen, translating complex legal concepts into clear, actionable insights that support informed decision-making </li><li>Proactively identify and mitigate risk, while driving process improvements that evolve ways of working from reactive to scalable and forward-looking </li><li>Support the development and execution of legal strategies, aligning supply chain and commercial priorities with broader organizational goals </li><li>Enhance team and organizational effectiveness, mentoring junior team members, collaborating with outside counsel, and contributing to initiatives that elevate overall legal support</li></ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+      "pubDate": 1781523570,
+      "expiryDate": 1786707570,
+      "applicationLink": "https://himalayas.app/companies/cummins/jobs/corporate-counsel-supply-chain",
+      "guid": "https://himalayas.app/companies/cummins/jobs/corporate-counsel-supply-chain"
+    }
+  ]
+}

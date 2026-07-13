@@ -1,0 +1,17 @@
+{
+  "slug": "emagine-polska-frontend-developer-warsaw-javascript",
+  "title": "Frontend Developer",
+  "companyName": "emagine Polska",
+  "body": "<p><strong>Project information:</strong></p><ul>\n<li><p>1 week notice period </p></li>\n<li><p>onbording in Malmo 2 weeks</p></li>\n<li><p>Hybrid 3 days from our office </p></li>\n</ul><p><strong>What we're looking for</strong></p><p>We are seeking a skilled Frontend Developer with a strong foundation in HTML and CSS. Proficiency in React and TypeScript will be considered a significant advantage. The ideal candidate should have experience in building and publishing reusable component libraries, such as Storybook, and should be comfortable working from designs and guidelines with minimal supervision.</p><p>Additionally, a background in design with proficiency in Sketch for UI/UX design is essential, along with a genuine passion for aesthetics. The candidate should be able to produce polished showcase materials, including demo videos, posters, and Keynote presentations. Video editing skills will be viewed favorably.</p><p><strong>Example of work tasks:</strong></p><ul>\n<li><p>Implement styling changes and UI restructuring across internal web applications, primarily focused on cosmetic updates with minimal impact on functionality.</p></li>\n<li><p>Build reusable UI components and maintain a shared component library (Storybook) used across multiple products.</p></li>\n<li><p>Enhance existing applications for a more polished and native feel during demos and presentations.</p></li>\n<li><p>Port and adapt existing web applications using established tooling, identifying integration blockers for the team.</p></li>\n<li><p>Create mockups for new macOS and web applications based on defined problem statements.</p></li>\n</ul><p><strong>Key Requirements:</strong></p><ul>\n<li><p>Solid understanding of HTML and CSS</p></li>\n<li><p>Experience with React and TypeScript</p></li>\n<li><p>Proficient in building reusable component libraries (e.g., Storybook)</p></li>\n<li><p>Ability to work independently from design guidelines</p></li>\n<li><p>Proficiency in Sketch for UI/UX design</p></li>\n<li><p>Strong design aesthetic and capability to produce polished materials</p></li>\n</ul><p><strong>Nice to Have:</strong></p><ul><li>\n<p>Video editing skills</p>\n<p></p>\n</li></ul>",
+  "requiredSkills": [],
+  "niceToHaveSkills": [],
+  "experienceLevel": {
+    "label": "Senior",
+    "value": "senior"
+  },
+  "city": "Warsaw",
+  "workplaceType": {
+    "label": "Hybrid",
+    "value": "hybrid"
+  }
+}

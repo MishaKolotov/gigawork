@@ -1,0 +1,2115 @@
+{
+ "criteriaSearch": {
+  "country": [],
+  "withSalaryMatch": [],
+  "city": [],
+  "more": [],
+  "employment": [],
+  "requirement": [
+   "React"
+  ],
+  "salary": [],
+  "jobPosition": [],
+  "applicationStatus": [],
+  "province": [],
+  "company": [],
+  "id": [],
+  "category": [],
+  "keyword": [],
+  "jobLanguage": [],
+  "seniority": [
+   "senior"
+  ]
+ },
+ "totalCount": 1374,
+ "postings": [
+  {
+   "id": "senior-reactjs-developer-verita-hr-Kraków",
+   "name": "Verita HR",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 50.06465009999999,
+       "longitude": 19.9449799
+      },
+      "url": "senior-reactjs-developer-verita-hr-krakow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 52.2296756,
+       "longitude": 21.0122287
+      },
+      "url": "senior-reactjs-developer-verita-hr-warszawa"
+     }
+    ],
+    "fullyRemote": false,
+    "covidTimeRemotely": false,
+    "hybridDesc": "The role requires onsite presence in either the Kraków or Warsaw office six times per month."
+   },
+   "posted": 1781189325307,
+   "title": "Senior ReactJS Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/veritahr_logo_20260325_151358.png",
+    "jobs_details": "companies/logos/jobs_details/veritahr_logo_20260325_151358.png",
+    "jobs_listing": "companies/logos/jobs_listing/veritahr_logo_20260325_151358.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/veritahr_logo_20260325_151358.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/veritahr_logo_20260325_151358.png",
+    "companies_details": "companies/logos/companies_details/veritahr_logo_20260325_151358.png",
+    "companies_listing": "companies/logos/companies_listing/veritahr_logo_20260325_151358.png",
+    "jobs_details_webp": "companies/logos/jobs_details/veritahr_logo_20260325_151358.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/veritahr_logo_20260325_151358.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/veritahr_logo_20260325_151358.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/veritahr_logo_20260325_151358.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/veritahr_logo_20260325_151358.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/veritahr_logo_20260325_151358.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/veritahr_logo_20260325_151358.png",
+    "companies_details_webp": "companies/logos/companies_details/veritahr_logo_20260325_151358.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/veritahr_logo_20260325_151358.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/veritahr_logo_20260325_151358.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/veritahr_logo_20260325_151358.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-reactjs-developer-verita-hr-krakow",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 25200.0,
+    "to": 35280.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "8XAD9TCM",
+   "searchBoost": false,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "TypeScript",
+      "type": "requirement"
+     },
+     {
+      "value": "Tailwind",
+      "type": "requirement"
+     }
+    ]
+   }
+  },
+  {
+   "id": "senior-reactjs-developer-verita-hr-Warszawa",
+   "name": "Verita HR",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 52.2296756,
+       "longitude": 21.0122287
+      },
+      "url": "senior-reactjs-developer-verita-hr-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 50.06465009999999,
+       "longitude": 19.9449799
+      },
+      "url": "senior-reactjs-developer-verita-hr-krakow"
+     }
+    ],
+    "fullyRemote": false,
+    "covidTimeRemotely": false,
+    "hybridDesc": "The role requires onsite presence in either the Kraków or Warsaw office six times per month."
+   },
+   "posted": 1781189325307,
+   "title": "Senior ReactJS Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/veritahr_logo_20260325_151358.png",
+    "jobs_details": "companies/logos/jobs_details/veritahr_logo_20260325_151358.png",
+    "jobs_listing": "companies/logos/jobs_listing/veritahr_logo_20260325_151358.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/veritahr_logo_20260325_151358.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/veritahr_logo_20260325_151358.png",
+    "companies_details": "companies/logos/companies_details/veritahr_logo_20260325_151358.png",
+    "companies_listing": "companies/logos/companies_listing/veritahr_logo_20260325_151358.png",
+    "jobs_details_webp": "companies/logos/jobs_details/veritahr_logo_20260325_151358.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/veritahr_logo_20260325_151358.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/veritahr_logo_20260325_151358.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/veritahr_logo_20260325_151358.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/veritahr_logo_20260325_151358.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/veritahr_logo_20260325_151358.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/veritahr_logo_20260325_151358.png",
+    "companies_details_webp": "companies/logos/companies_details/veritahr_logo_20260325_151358.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/veritahr_logo_20260325_151358.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/veritahr_logo_20260325_151358.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/veritahr_logo_20260325_151358.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-reactjs-developer-verita-hr-warszawa",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 25200.0,
+    "to": 35280.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "8XAD9TCM",
+   "searchBoost": false,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "TypeScript",
+      "type": "requirement"
+     },
+     {
+      "value": "Tailwind",
+      "type": "requirement"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-Remote",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-Wrocław",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-lodz",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-lublin",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "remote-senior-react-frontend-developer-blue-veery-masovian",
+   "name": "blue veery GmbH",
+   "location": {
+    "places": [
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+      "provinceOnly": true
+     },
+     {
+      "city": "Remote",
+      "url": "remote-senior-react-frontend-developer-blue-veery"
+     },
+     {
+      "country": {
+       "code": "pl",
+       "name": "Polish"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "remote-senior-react-frontend-developer-blue-veery-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "remote-senior-react-frontend-developer-blue-veery-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "remote-senior-react-frontend-developer-blue-veery-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "remote-senior-react-frontend-developer-blue-veery-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "remote-senior-react-frontend-developer-blue-veery-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "remote-senior-react-frontend-developer-blue-veery-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": ""
+   },
+   "posted": 1780999801416,
+   "renewed": 1781172601416,
+   "title": "Remote Senior React Frontend Developer",
+   "technology": "React",
+   "logo": {
+    "original": "companies/logos/original/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_listing_2x": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_details": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_webp": "companies/logos/jobs_details/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_webp": "companies/logos/jobs_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.png",
+    "companies_listing_2x": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.png",
+    "jobs_details_2x_webp": "companies/logos/jobs_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "jobs_listing_2x_webp": "companies/logos/jobs_listing_2x/logo_zugeschnitten_20241107_194913.webp",
+    "original_pixel_image": "companies/logos/original_pixel_image/logo_zugeschnitten_20241107_194913.png",
+    "companies_details_webp": "companies/logos/companies_details/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_webp": "companies/logos/companies_listing/logo_zugeschnitten_20241107_194913.webp",
+    "companies_details_2x_webp": "companies/logos/companies_details_2x/logo_zugeschnitten_20241107_194913.webp",
+    "companies_listing_2x_webp": "companies/logos/companies_listing_2x/logo_zugeschnitten_20241107_194913.webp"
+   },
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "remote-senior-react-frontend-developer-blue-veery-masovian",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 15000.0,
+    "to": 17000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QDISF0SB",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true,
+   "tiles": {
+    "values": [
+     {
+      "value": "frontend",
+      "type": "category"
+     },
+     {
+      "value": "React",
+      "type": "requirement"
+     },
+     {
+      "value": "pl",
+      "type": "jobLanguage"
+     },
+     {
+      "value": "en",
+      "type": "jobLanguage"
+     }
+    ]
+   }
+  }
+ ]
+}
